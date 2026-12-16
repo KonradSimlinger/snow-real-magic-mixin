@@ -1,0 +1,15 @@
+{
+	"schemaVersion": 1,
+	"id": "snow_real_magic_mixins",
+	"version": "${version}",
+	"name": "Snow Real Magic Mixins",
+	"description": "Makes Snow! Real Magic! snow melt faster while the sun is up.",
+	"license": "All-Rights-Reserved",
+	"environment": "*",
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"snowrealmagic": "*"
+	}
+}
