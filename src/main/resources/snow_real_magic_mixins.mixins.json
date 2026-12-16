@@ -1,0 +1,9 @@
+{
+	"required": true,
+	"package": "net.snowmelt.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": ["HooksMixin"],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

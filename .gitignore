@@ -41,3 +41,7 @@ replay_*.log
 
 run-client/
 run-client2/
+
+# decompiled Snow! Real Magic! code
+
+/SnowRealMagic-src/
